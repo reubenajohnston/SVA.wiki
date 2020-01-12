@@ -15,5 +15,5 @@
 1. heap safety
 1. defenses in depth
 1. return oriented programming
-1. fuzzing, v1A
+1. fuzzing
 1. symbolic execution
