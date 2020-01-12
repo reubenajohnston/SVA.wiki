@@ -1,8 +1,8 @@
 # Fall 2019
-* Team 1-CoolNES
-* Team 2-PeekUdpKrnl
-* Team 3-EternalBlue
-* Team 4-TrickBot
+* Team 1-[CoolNES](https://jh.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=4188dc95-d395-420e-9040-ab29015d12e8)
+* Team 2-[PeekUdpKrnl](https://jh.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=2441a4cc-dd7c-4eeb-84c4-ab2a0002883d)
+* Team 3-[EternalBlue](https://jh.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=ae3b2464-b863-4202-a83c-ab2900c4cb36)
+* Team 4-[TrickBot](https://jh.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=c1445f5c-8bfc-47b9-9e31-ab22011f9147)
 
 # Fall 2018
 * Team 1-[VirtualBox Case Study](https://jh.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=aea45f7b-5529-4ed1-9795-a9b200336da2)
