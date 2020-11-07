@@ -1,4 +1,4 @@
-Instructions files for the exercises listed below are located in the [repository](https://github.com/jhu-information-security-institute/SVA/tree/master/class-exercises)
+Instructions files for the exercises listed below are located in the **OneDrive folder**
 
 1. vulnerabilities
 1. software security lifecycle and security assessments
