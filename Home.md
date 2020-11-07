@@ -1,9 +1,9 @@
 Welcome to the SVA wiki!
 # Links
-* [[Classroom Exercises]]
 * [[Final Projects]]
+* [[Classroom Exercises]]
 
-# Organization
+# Resources
 * Old student presentations are archived on my Onedrive share
 * Binaries are archived in our SVA mssi-lab network fileshare: `\\sitatunga.mssi-lab.isi.jhu.edu\Shared\sva`
 * VMs are hosted by our MSSI-LAB Vsphere server
