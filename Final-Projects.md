@@ -33,10 +33,10 @@
 * Team 13 - [DLL injection exploits case study](https://jh.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=9bc1991c-2bf9-4b08-97d4-5fd3bbc258ca)
 
 # Fall 2016
-* team1-[SQL injection](https://github.com/jhu-information-security-institute/SVA/blob/master/final-projects/2016/team1-project%20slides(bailey%2Calpert%2Ckosturko).pdf)
-* team2-[Software model checking](https://github.com/jhu-information-security-institute/SVA/blob/master/final-projects/2016/team2-project%20slides(hao%2Cguan%2Cliu%2Ccao).pdf)
-* team3-[Shellshock case study](https://github.com/jhu-information-security-institute/SVA/blob/master/final-projects/2016/team3-project%20slides(krishak%2Csubramanian%2Cchandok).pdf)
-* team4-[ROP on Linux](https://github.com/jhu-information-security-institute/SVA/blob/master/final-projects/2016/team4-project%20slides(kulkarni%2Csachdev).pdf)
-* team5-[Latex exploits](https://github.com/jhu-information-security-institute/SVA/blob/master/final-projects/2016/team5-project%20slides(aljohani%2Cal%20muhander%2Cbhargava).pdf)
-* team6-[Detecting Android malware dynamically](https://github.com/jhu-information-security-institute/SVA/blob/master/final-projects/2016/team6-project%20slides(xie%2Czhang).pdf)
-* team7-[Windows heap overflows](https://github.com/jhu-information-security-institute/SVA/blob/master/final-projects/2016/team7-project%20slides(LiLeiYu).pdf)
+* team1-SQL injection-team1-project%20slides(bailey%2Calpert%2Ckosturko).pdf
+* team2-Software model checking-team2-project%20slides(hao%2Cguan%2Cliu%2Ccao).pdf
+* team3-Shellshock case study-team3-project%20slides(krishak%2Csubramanian%2Cchandok).pdf
+* team4-ROP on Linux-team4-project%20slides(kulkarni%2Csachdev).pdf
+* team5-Latex exploits-team5-project%20slides(aljohani%2Cal%20muhander%2Cbhargava).pdf
+* team6-Detecting Android malware dynamically-team6-project%20slides(xie%2Czhang).pdf
+* team7-Windows heap overflows-team7-project%20slides(LiLeiYu).pdf
