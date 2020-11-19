@@ -21,6 +21,7 @@ Welcome to the SVA wiki!
         * VPN setup in Kali VM
     * [Wifi access](https://wiki.isi.jhu.edu/index.php/WiFi)
     * VSphere: `https://shrew.mssi-lab.isi.jhu.edu`
+        * Networks: sva-private, jhuisi-mssi-1
     * NTFS network file share: `\\sitatunga.mssi-lab.isi.jhu.edu\Shared\sva`
         * CIFS mount in Kali VM
     * Ghidra server
