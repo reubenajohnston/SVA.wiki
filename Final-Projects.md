@@ -1,7 +1,7 @@
 # Fall 2020
-* Team 1-ntpdremoteroot
-* Team 2-poisonedrdp
-* Team 3-peekudpkrnl
+* Team 1-[ntpdremoteroot](https://github.com/jhu-information-security-institute/sva-ntpdremoteroot/wiki)
+* Team 2-[poisonedrdp](https://github.com/jhu-information-security-institute/sva-poisonedrdp/wiki)
+* Team 3-[peekudpkrnl](https://github.com/jhu-information-security-institute/sva-peekudpkrnl/wiki)
 # Fall 2019
 * Team 1-[CoolNES](https://jh.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=4188dc95-d395-420e-9040-ab29015d12e8)
 * Team 2-[PeekUdpKrnl](https://jh.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=2441a4cc-dd7c-4eeb-84c4-ab2a0002883d)
