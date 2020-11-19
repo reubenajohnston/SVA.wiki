@@ -9,7 +9,7 @@ Welcome to the SVA wiki!
 * [[Final projects]]
 * [[Classroom Exercises]]
 * [[Ghidra]] server
-* NTFS network file share \\sitatunga.mssi-lab.isi.jhu.edu\Shared\sva
+* NTFS network file share `\\sitatunga.mssi-lab.isi.jhu.edu\Shared\sva`
 * MSSI-LAB
     * [Accounts](https://wiki.isi.jhu.edu/index.php/MSSI_Accounts)
     * [VPN access](https://wiki.isi.jhu.edu/index.php/VPN)
