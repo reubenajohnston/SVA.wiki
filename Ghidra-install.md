@@ -1,0 +1,13 @@
+* Install Oracle JDK
+    * `$ sudo mkdir -p /usr/java && cd /usr/java`
+    * `$ sudo tar -xvf ~/Downloads/jdk-11.0.9_linux-x64_bin.tar.gz`
+    * Add the following to `/root/.bashrc`
+`export JAVA_HOME="/usr/java/jdk-11.0.9"
+PATH="$PATH:$JAVA_HOME/bin"`
+* Install Ghidra
+    * `$ sudo mkdir -p /opt/ghidra && cd /opt/ghidra`
+    * `$ sudo unzip ~/Downloads/ghidra_9.2_PUBLIC_20201113.zip`
+    * Append the following to `/root/.bashrc` line modifying PATH
+`PATH="$PATH:/opt/ghidra/ghidra_9.2_PUBLIC:/opt/ghidra/ghidra_9.2_PUBLIC/server"`
+    * `$ sudo su`
+    * `$ svrInstall`
