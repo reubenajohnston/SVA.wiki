@@ -11,6 +11,7 @@ Welcome to the SVA wiki!
 * MSSI-LAB
     * [Accounts](https://wiki.isi.jhu.edu/index.php/MSSI_Accounts)
     * [VPN access](https://wiki.isi.jhu.edu/index.php/VPN)
+        * VPN setup in Kali
     * [Wifi access](https://wiki.isi.jhu.edu/index.php/WiFi)
     * VSphere: `https://shrew.mssi-lab.isi.jhu.edu`
     * NTFS network file share: `\\sitatunga.mssi-lab.isi.jhu.edu\Shared\sva`
@@ -18,6 +19,7 @@ Welcome to the SVA wiki!
 * Virtual machines
     * MSSI-LAB VSphere (see above)
     * Workstation or Fusion: [JHU-ISI's OnTheHub](https://e5.onthehub.com/WebStore/ProductsByMajorVersionList.aspx?cmi_cs=1&cmi_mnuMain=16a020b5-ed3c-df11-b4ab-0030487d8897&ws=c43393db-6828-de11-a497-0030485a8df0&vsro=8)
+        * Kali VM setup
 * MS Office
     * [JHU's Office365 Portal](https://portal.office.com/)
 * Panopto (see Blackboard)
