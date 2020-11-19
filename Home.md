@@ -8,8 +8,9 @@ Welcome to the SVA wiki!
 * Lectures
     * Zoom session link (see Blackboard)
     * Recordings (see Panopto folder on Blackboard)
+    * Slides
+    * [[Classroom Exercises]]
 * [[Final projects]]
-* [[Classroom Exercises]]
 * MSSI-LAB
     * [Accounts](https://wiki.isi.jhu.edu/index.php/MSSI_Accounts)
     * [VPN access](https://wiki.isi.jhu.edu/index.php/VPN)
