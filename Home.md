@@ -13,6 +13,8 @@ Welcome to the SVA wiki!
 * VPN access: MSSI-LAB
 * VMware
     * Vsphere: https://shrew.mssi-lab.isi.jhu.edu
-    * Workstation or Fusion
+    * Workstation or Fusion: [JHU-ISI's OnTheHub](https://e5.onthehub.com/WebStore/ProductsByMajorVersionList.aspx?cmi_cs=1&cmi_mnuMain=16a020b5-ed3c-df11-b4ab-0030487d8897&ws=c43393db-6828-de11-a497-0030485a8df0&vsro=8)
+* MS Office
+    * [JHU's Office365 Portal](https://portal.office.com/)
 * Panopto
 * [[Textbooks]]
