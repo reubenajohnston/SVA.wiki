@@ -10,6 +10,7 @@ Welcome to the SVA wiki!
     * Recordings (see Panopto folder on Blackboard)
     * Slides
     * [[Classroom Exercises]]
+* Exams (see instructions for Respondus on Blackboard)
 * [[Final projects]]
 * MSSI-LAB
     * [Accounts](https://wiki.isi.jhu.edu/index.php/MSSI_Accounts)
