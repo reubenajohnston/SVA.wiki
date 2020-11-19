@@ -8,13 +8,13 @@ Welcome to the SVA wiki!
 * Lecture Sessions via Zoom (see Blackboard)
 * [[Final projects]]
 * [[Classroom Exercises]]
-* [[Ghidra]] server
 * MSSI-LAB
     * [Accounts](https://wiki.isi.jhu.edu/index.php/MSSI_Accounts)
     * [VPN access](https://wiki.isi.jhu.edu/index.php/VPN)
     * [Wifi access](https://wiki.isi.jhu.edu/index.php/WiFi)
     * VSphere: `https://shrew.mssi-lab.isi.jhu.edu`
     * NTFS network file share: `\\sitatunga.mssi-lab.isi.jhu.edu\Shared\sva`
+    * [[Ghidra]] server
 * Virtual machines
     * MSSI-LAB VSphere (see above)
     * Workstation or Fusion: [JHU-ISI's OnTheHub](https://e5.onthehub.com/WebStore/ProductsByMajorVersionList.aspx?cmi_cs=1&cmi_mnuMain=16a020b5-ed3c-df11-b4ab-0030487d8897&ws=c43393db-6828-de11-a497-0030485a8df0&vsro=8)
