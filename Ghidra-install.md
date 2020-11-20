@@ -1,3 +1,8 @@
+* SVA-GHIDRA server specs
+    * 2 CPU
+    * 200 GB hard disk
+    * 8 GB RAM
+    * Ubuntu 20.04.1 live server with apt packages: xinit, net-tools, xfce4, xfce4-goodies, tightvncserver, firefox
 * Binaries are available at `https://ghidra-sre.org`
 * Install documentation
     * `https://ghidra-sre.org/InstallationGuide.html`
