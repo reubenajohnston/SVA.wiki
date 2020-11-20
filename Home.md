@@ -17,7 +17,7 @@ Welcome to the SVA wiki!
 * [[Final projects]]
 * MSSI-LAB
     * [Accounts](https://wiki.isi.jhu.edu/index.php/MSSI_Accounts)
-    * [VPN access](https://wiki.isi.jhu.edu/index.php/VPN) and [VPN client setup](VPN-client-setup)
+    * [VPN client setup](VPN-client-setup)
     * [Wifi access](https://wiki.isi.jhu.edu/index.php/WiFi)
     * VSphere: `https://shrew.mssi-lab.isi.jhu.edu`
         * Networks: sva-private, jhuisi-mssi-1
