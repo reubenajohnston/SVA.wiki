@@ -25,6 +25,7 @@ Welcome to the SVA wiki!
     * NTFS network file share: `\\sitatunga.mssi-lab.isi.jhu.edu\Shared\sva`
         * CIFS mount in Kali VM
     * [Ghidra server](Ghidra)
+        * Accounts
         * Setup access from Kali VM
 * Virtual machines
     * MSSI-LAB VSphere (see above)
