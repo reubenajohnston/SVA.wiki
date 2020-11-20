@@ -23,7 +23,6 @@ Welcome to the SVA wiki!
     * VSphere: `https://shrew.mssi-lab.isi.jhu.edu`
         * Networks: sva-private, jhuisi-mssi-1
     * [Shared NTFS folder](NTFS): `\\sitatunga.mssi-lab.isi.jhu.edu\Shared\sva`
-        * CIFS mount in Kali VM
     * [Ghidra server](Ghidra)
         * Accounts
         * Setup access from Kali VM
