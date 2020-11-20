@@ -8,3 +8,5 @@
 * Type your mssi-lab username and password into the Authentication section's fields and click Save
 * To connect the tunnel, left click on the network icon on the right side of the task bar and select VPN Connections->meerkat-UDP4-1194
 * To validate connectivity, try pinging shrew.mssi-lab.isi.jhu.edu
+# Other instructions
+* See [VPN access](https://wiki.isi.jhu.edu/index.php/VPN)
