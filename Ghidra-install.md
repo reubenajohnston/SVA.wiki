@@ -3,6 +3,7 @@
     * 200 GB hard disk
     * 8 GB RAM
     * Ubuntu 20.04.1 live server with apt packages: xinit, net-tools, xfce4, xfce4-goodies, tightvncserver, firefox
+    * Access is via ssh or vnc; for vnc to work, there must be no other xfce sessions (i.e., all vsphere console sessions must be logged out)
 * Binaries are available at `https://ghidra-sre.org`
 * Install documentation
     * `https://ghidra-sre.org/InstallationGuide.html`
