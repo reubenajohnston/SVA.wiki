@@ -21,3 +21,6 @@ PATH="$PATH:$JAVA_HOME/bin"`
 `PATH="$PATH:/opt/ghidra/ghidra_9.2_PUBLIC:/opt/ghidra/ghidra_9.2_PUBLIC/server"`
     * `$ sudo su`
     * `# svrInstall`
+* Default port is 13100
+* Stop the server: `$ sudo systemctl stop ghidraSvr.service`
+* Start the server: `$ sudo systemctl start ghidraSvr.service`
