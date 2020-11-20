@@ -1,3 +1,7 @@
+* Binaries are available at `https://ghidra-sre.org`
+* Install documentation
+    * `https://ghidra-sre.org/InstallationGuide.html`
+    * Ghidra installation directory (e.g., `/opt/ghidra/ghidra_9.2_PUBLIC`): `.../server/svrREADME.html`
 * Install Oracle JDK
     * `$ sudo mkdir -p /usr/java && cd /usr/java`
     * `$ sudo tar -xvf ~/Downloads/jdk-11.0.9_linux-x64_bin.tar.gz`
