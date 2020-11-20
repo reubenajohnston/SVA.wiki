@@ -24,3 +24,4 @@ PATH="$PATH:$JAVA_HOME/bin"`
 * Default port is 13100
 * Stop the server: `$ sudo systemctl stop ghidraSvr.service`
 * Start the server: `$ sudo systemctl start ghidraSvr.service`
+* Check status of the server: `$ systemctl status ghidraSvr.service`
