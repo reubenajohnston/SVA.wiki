@@ -14,7 +14,7 @@
     * Add the following to `/root/.bashrc`
 `export JAVA_HOME="/usr/java/jdk-11.0.9"
 PATH="$PATH:$JAVA_HOME/bin"`
-* Install Ghidra
+* Install Ghidra 
     * `$ sudo mkdir -p /opt/ghidra && cd /opt/ghidra`
     * `$ sudo unzip ~/Downloads/ghidra_9.2_PUBLIC_20201113.zip`
     * Append the following to `/root/.bashrc` line modifying PATH
@@ -25,3 +25,7 @@ PATH="$PATH:$JAVA_HOME/bin"`
 * Stop the server: `$ sudo systemctl stop ghidraSvr.service`
 * Start the server: `$ sudo systemctl start ghidraSvr.service`
 * Check status of the server: `$ systemctl status ghidraSvr.service`
+* Add users via: `# svrAdmin -add <USERNAME-TO-ADD>
+* Create shared projects from ghidra by specifying sva-ghidra.mssi-lab.isi.jhu.edu and port 13100
+* Update access lists for shared projects from ghidra by selecting Project->Edit Project Access List, when logged in as an administrator to it
+* **Todo**: need to create automated backups of the repositories folder; the server should be stopped when backing up /opt/ghidra/ghidra_9.2_PUBLIC/repositories
