@@ -1,4 +1,4 @@
-# Kali
+# Kali instructions
 * Download [meerkat-UDP4-1194-config.zip](https://gemsbok.isi.jhu.edu/vpn/meerkat-UDP4-1194-config.zip) and unzip it
 * Copy the files into /etc/openvpn/client
 * Settings->Advanced Network Configuration
