@@ -1,4 +1,4 @@
-Instructions files for the exercises listed below are located in the **OneDrive folder**
+TODO: Provide OneDrive share links for instructions files for the exercises
 
 1. vulnerabilities
 1. software security lifecycle and security assessments
