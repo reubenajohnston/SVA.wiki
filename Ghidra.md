@@ -20,4 +20,4 @@ PATH="$PATH:$JAVA_HOME/bin"`
     * Append the following to `/root/.bashrc` line modifying PATH
 `PATH="$PATH:/opt/ghidra/ghidra_9.2_PUBLIC:/opt/ghidra/ghidra_9.2_PUBLIC/server"`
     * `$ sudo su`
-    * `$ svrInstall`
+    * `# svrInstall`
