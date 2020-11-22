@@ -24,7 +24,7 @@ PATH="$PATH:$JAVA_HOME/bin"`
 * Stop the server: `# ghidraSvr stop`
 * Start the server: `# ghidraSvr start`
 * Check status of the server: `# ghidraSvr status`
-* Increase password timeout by editing /opt/ghidra/ghidra_9.1_PUBLIC/server/server.conf
+* Increase password timeout (-e0 is does not expire) by editing /opt/ghidra/ghidra_9.1_PUBLIC/server/server.conf
   ```
   wrapper.app.parameter.1=-a0
   wrapper.app.parameter.2=-e0
