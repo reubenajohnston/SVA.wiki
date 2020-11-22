@@ -21,12 +21,14 @@ PATH="$PATH:$JAVA_HOME/bin"`
 `PATH="$PATH:/opt/ghidra/ghidra_9.2_PUBLIC:/opt/ghidra/ghidra_9.2_PUBLIC/server"`
     * `$ sudo su`
     * `# svrInstall`
-* Stop the server: `$ sudo systemctl stop ghidraSvr.service`
-* Start the server: `$ sudo systemctl start ghidraSvr.service`
-* Check status of the server: `$ systemctl status ghidraSvr.service`
+* Stop the server: `# ghidraSvr stop`
+* Start the server: `# ghidraSvr start`
+* Check status of the server: `# ghidraSvr status`
 * Increase password timeout by editing /opt/ghidra/ghidra_9.1_PUBLIC/server/server.conf
   ```
-  wrapper.app.parameter.1=-a0 -e10
+  wrapper.app.parameter.1=-a0
+  wrapper.app.parameter.2=-e0
+  wrapper.app.parameter.3=${ghidra.repositories.dir}
   ```
 * Add users via: `# svrAdmin -add <USERNAME-TO-ADD>
 * Create shared projects from ghidra by specifying sva-ghidra.mssi-lab.isi.jhu.edu and port 13100
