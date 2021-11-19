@@ -1,4 +1,4 @@
-* SVA-GHIDRA (`sva-ghidra.mssi-lab.isi.jhu.edu`) server specs
+* SVA-GHIDRA (`sva-ghidra.mssi-lab.isi.jhu.edu`, port `13100`) server specs
     * 2 CPU
     * 200 GB hard disk
     * 8 GB RAM
