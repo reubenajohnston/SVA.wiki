@@ -31,6 +31,7 @@ PATH="$PATH:$JAVA_HOME/bin"`
   wrapper.app.parameter.3=${ghidra.repositories.dir}
   ```
     * Note, default password timeout is 1 day.  If a password expires, you have to reset that user's password using `# svrAdmin -reset <USERNAME>`
+    * The default password is `changeme`
 * Add users via: `# svrAdmin -add <USERNAME-TO-ADD>
 * Create shared projects from ghidra by specifying sva-ghidra.mssi-lab.isi.jhu.edu and port 13100
 * Update access lists for shared projects from ghidra by selecting Project->Edit Project Access List, when logged in as an administrator to it
