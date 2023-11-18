@@ -11,7 +11,12 @@
 * 2014, Durumeric et al., The Matter of Heartbleed, ACM Proceedings of the 2014 Conference on Internet Measurement, pp. 475-488
 * 2015, Delamore et al., A Global, Empirical Analysis of the Shellshock Vulnerability in Web Applications, IEEE Trustcom/BigDataSE/ISPA, pp. 1129-1135
 * 2016, Saiyed, Cryptolocker, ISSA Journal, Vol. 14, No. 4, pp. 15-18
-
+* 2017, Seri and Livne, Exploiting BlueBorne in Linux-based IoT devices, Armis
+* 2017, Microsoft Defender ATP Research Team, Exploring the crypt: Analysis of the WannaCrypt ransomware
+SMB exploit propagation
+* 2018, Lipp et al., Meltdown: Reading Kernel Memory from User Space, Proceedings of the
+27th USENIX Security Symposium, pp. 973-990
+* 2019, Kocher et al., Spectre Attacks: Exploiting Speculative Execution, IEEE Symposium on Security and Privacy, 
 # Computer security
 
 # Security assessments and risk analysis
