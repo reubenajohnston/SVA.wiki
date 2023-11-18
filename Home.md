@@ -1,6 +1,4 @@
 Welcome to the SVA wiki!
-
-# Knowledge management (KM) 
 * Readings
     * [[Textbooks]]
     * [[Papers]]
