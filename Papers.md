@@ -14,9 +14,11 @@
 * 2017, Seri and Livne, Exploiting BlueBorne in Linux-based IoT devices, Armis
 * 2017, Microsoft Defender ATP Research Team, Exploring the crypt: Analysis of the WannaCrypt ransomware
 SMB exploit propagation
+* 2017, Grossman, ETERNALBLUE – EVERYTHING THERE IS TO KNOW, Checkpoint
 * 2018, Lipp et al., Meltdown: Reading Kernel Memory from User Space, Proceedings of the
 27th USENIX Security Symposium, pp. 973-990
-* 2019, Kocher et al., Spectre Attacks: Exploiting Speculative Execution, IEEE Symposium on Security and Privacy, 
+* 2019, Kocher et al., Spectre Attacks: Exploiting Speculative Execution, IEEE Symposium on Security and Privacy
+* 2022, Everson et al., Log4shell: Redefining the Web Attack Surface, Workshop on Measurements, Attacks, and Defenses for the Web
 # Computer security
 
 # Security assessments and risk analysis
