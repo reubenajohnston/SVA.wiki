@@ -14,7 +14,7 @@
 1. Heap safety
 1. Return-oriented programming
 1. Advanced debugging
-1. Valgrind exploration
+1. Memory profilers
 1. Record and replay
 1. Memory forensics
 1. Fuzzing
