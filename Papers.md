@@ -9,6 +9,9 @@
 * 2013, Kushner, The Real Story of Stuxnet, IEEE Spectrum, Vol. 50, No. 3, pp 48-53
 * 2014, Carvalho et al., Heartbleed 101, IEEE Security and Privacy, Vol. 12, No. 4, pp. 63-67
 * 2014, Durumeric et al., The Matter of Heartbleed, ACM Proceedings of the 2014 Conference on Internet Measurement, pp. 475-488
+* 2015, Delamore et al., A Global, Empirical Analysis of the Shellshock Vulnerability in Web Applications, IEEE Trustcom/BigDataSE/ISPA, pp. 1129-1135
+* 2016, Saiyed, Cryptolocker, ISSA Journal, Vol. 14, No. 4, pp. 15-18
+
 # Computer security
 
 # Security assessments and risk analysis
