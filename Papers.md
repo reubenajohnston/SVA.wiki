@@ -1,3 +1,5 @@
+**Please see our Canvas page for the course to download papers mentioned below.**
+
 # History
 * 1988, Spafford, The Internet Worm Program: An Analysis, Technical Report CSD-TR-823, Purdue University
 * 2000, Bishop, Analysis of the ILOVEYOU Worm
