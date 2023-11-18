@@ -1,6 +1,6 @@
 Welcome to the SVA wiki!
 
-Please use the sidebar for navigating the wiki.
+Use the sidebar for navigating the wiki.
 * Readings
     * [[Textbooks]]
     * [[Papers]]
