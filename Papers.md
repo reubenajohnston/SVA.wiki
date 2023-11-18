@@ -1,5 +1,5 @@
 # History
-
+* 1988, Spafford, The Internet Worm Program: An Analysis, Technical Report CSD-TR-823, Purdue University
 # Computer security
 
 # Security assessments and risk analysis
