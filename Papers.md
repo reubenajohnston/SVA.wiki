@@ -4,6 +4,11 @@
 * 2001, Berghel, The Code Red Worm, Communications of the ACM, Vol. 44, No. 12, pp. 15-19
 * 2003, Moore et al., Inside the Slammer Worm, IEEE Security and Privacy, Vol. 1, No. 4, pp. 33-39
 * 2005, Bailey et al., The Blaster Worm: Then and Now, IEEE Security and Privacy, Vol. 3, No. 4, pp. 26-31
+* 2009, Lawton, On the Trail of the Conficker Worm, IEEE Computer, Vol. 42, No. 6, pp. 19-22
+* 2011, Falliere et al., W32.Stuxnet Dossier, Symantec Security Response, version 1.4
+* 2013, Kushner, The Real Story of Stuxnet, IEEE Spectrum, Vol. 50, No. 3, pp 48-53
+* 2014, Carvalho et al., Heartbleed 101, IEEE Security and Privacy, Vol. 12, No. 4, pp. 63-67
+* 2014, Durumeric et al., The Matter of Heartbleed, ACM Proceedings of the 2014 Conference on Internet Measurement, pp. 475-488
 # Computer security
 
 # Security assessments and risk analysis
