@@ -1,0 +1,5 @@
+1. Threat modeling-students explore a real-world software product from the perspective of an attacker with the goal of improving its security by providing suggestions for improved security
+1. Reverse engineering-students reverse engineer a real-world, open-source software product and an instructor-provided binary to learn about concepts associated with reverse engineering
+1. Stack-smash exploit for Duke Nukem II-students reverse engineer and develop a stack-smashing exploit for a vulnerable version of Duke Nukem II
+1. Format-string exploit for Angband-students reverse engineer and develop a format-string exploit for a vulnerable version of Angband
+1. Unlink dlmalloc+ROP exploit for Colossal Cave Adventure-students reverse engineer and develop an unlink+return-oriented programming exploit for a vulnerable version of Colossal Cave Adventure
