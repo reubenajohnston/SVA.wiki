@@ -1,2 +1,3 @@
-* [[Readings]]
 * [[Lecture-Topics]]
+* [[Exercises]]
+* [[Readings]]
