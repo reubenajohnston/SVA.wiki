@@ -1,9 +1,6 @@
 Welcome to the SVA wiki!
 
 Use the sidebar for navigating the wiki.
-* Readings
-    * [[Textbooks]]
-    * [[Papers]]
 * [[Lecture Topics]]
 * [[Classroom Exercises]]
 * [[Final projects]]
