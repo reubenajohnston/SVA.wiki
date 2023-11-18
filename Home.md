@@ -1,7 +1,6 @@
 Welcome to the SVA wiki!
 
 Use the sidebar for navigating the wiki.
-* [[Lecture Topics]]
 * [[Classroom Exercises]]
 * [[Final projects]]
 * [Ghidra server](Ghidra)
