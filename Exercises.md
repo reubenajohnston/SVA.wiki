@@ -1,3 +1,7 @@
+**Please see our Canvas page for the course to download exercises mentioned below.**
+
+My [softwaresecuritylearning](https://gitlab.com/softwaresecuritylearning) Gitlab project contains numerous source-code repositories associated with the exercises below.
+
 1. Vulnerabilities
 1. Threat modeling
 1. From source code to machine instructions
