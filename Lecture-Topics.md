@@ -1,3 +1,5 @@
+Please see our Canvas page for the course to download lectures mentioned below.
+
 * Software security concepts
 * Taxonomies for vulnerabilities
 * Software security lifecycle and security components
