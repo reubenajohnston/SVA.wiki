@@ -6,3 +6,5 @@ The CONOP is: Install gdbserver and run the executable using gdbserver and the c
     $ gdbserver --startup-with-shell --disable-randomization :2345 RigelEngine -s data
     ```
 * Terminal 2 run eclipse and initiate remote gdb target (manual setup launcher configuration)
+
+The HW3-5 binaries might need to run from the host and not in your Docker development container that is running gdb in Eclipse.  For these, run the binary in gdbserver from the host and remotely attach to it from gdb in Eclipse running in the container.
