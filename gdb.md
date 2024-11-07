@@ -11,6 +11,11 @@
     ```
     (gdb) info symbol <address>
     ```
+# Useful `~/.gdbinit`
+```
+set disable-randomization on
+set disassembly-flavor intel
+```
 
 # Remote debugging with gdbserver and Eclipse
 
