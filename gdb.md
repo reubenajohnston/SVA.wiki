@@ -18,8 +18,12 @@ set disassembly-flavor intel
 ```
 
 # Remote debugging with gdbserver and Eclipse
+$ sudo apt-get install gdbserver
+## gdbserver from Eclipse
+The CONOP is: Setup Eclipse for a C/C++ Remote debug configuration and it will setup gdbserver and the application for you.
 
-The CONOP is: Install gdbserver and run the executable using gdbserver and the commands below. Then, setup Eclipse for a remote gdb target debug configuration and it will attach to the session running in the gdbserver when you debug.
+## gdbserver from shell
+The CONOP is: Install gdbserver and run the executable using gdbserver. and the commands below. Then, setup Eclipse for a remote gdb target debug configuration and it will attach to the session running in the gdbserver when you debug.
 * Terminal 1 run the server
     ```
     $ gdbserver --startup-with-shell --disable-randomization :2345 RigelEngine -s data
